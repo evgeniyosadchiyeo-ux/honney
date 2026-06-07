@@ -1,479 +1,95 @@
 <!DOCTYPE html>
-<html lang="uk" class="scroll-smooth">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Медовий Край | Елітний Буркуновий Мед</title>
+    <title>Новотаромське - Офіційний сайт громади</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        // Преміальна палітра
-                        premiumNavy: '#0B2447',
-                        premiumGold: '#D4AF37',
-                        lightBg: '#FDFBF7',
-                        darkAccent: '#19376D',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    boxShadow: {
-                        'premium': '0 20px 40px -15px rgba(11, 36, 71, 0.08)',
-                        'gold': '0 10px 30px -10px rgba(212, 175, 55, 0.3)',
-                    }
-                }
-            }
-        }
-    </script>
     <style>
-        body { 
-            font-family: 'Inter', sans-serif; 
-            background-color: #FDFBF7;
-            color: #333;
-        }
-        .text-gold-gradient {
-            background: linear-gradient(135deg, #D4AF37 0%, #AA8A26 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .bg-gold-gradient {
-            background: linear-gradient(135deg, #D4AF37 0%, #AA8A26 100%);
-        }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; }
     </style>
 </head>
-<body class="antialiased selection:bg-premiumGold selection:text-white">
+<body class="bg-gray-50 text-gray-900 font-sans">
 
-    <header class="fixed w-full top-0 z-50 bg-lightBg/90 backdrop-blur-md border-b border-gray-200/50 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12">
-            <div class="flex justify-between items-center h-24">
-                <!-- Logo -->
-                <div class="flex items-center gap-3 cursor-pointer group" onclick="window.scrollTo(0,0)">
-                    <div class="w-10 h-10 flex items-center justify-center border border-premiumGold rounded-full text-premiumGold group-hover:bg-premiumGold group-hover:text-white transition-all duration-500">
-                        <i class="fa-solid fa-droplet"></i>
-                    </div>
-                    <span class="font-medium text-xl text-premiumNavy tracking-widest uppercase">Медовий<span class="text-premiumGold">Край</span></span>
-                </div>
-                
-                <!-- Desktop Nav -->
-                <nav class="hidden md:flex space-x-10">
-                    <a href="#about" class="text-sm uppercase tracking-widest text-gray-500 hover:text-premiumNavy transition-colors">Про мед</a>
-                    <a href="#product" class="text-sm uppercase tracking-widest text-gray-500 hover:text-premiumNavy transition-colors">Колекція</a>
-                    <a href="#advantages" class="text-sm uppercase tracking-widest text-gray-500 hover:text-premiumNavy transition-colors">Якість</a>
-                </nav>
-
-                <!-- Action Button -->
-                <a href="#product" class="hidden md:inline-flex items-center justify-center px-8 py-3 text-sm tracking-widest uppercase font-medium rounded-full text-white bg-premiumNavy hover:bg-darkAccent shadow-premium transition-all duration-300 hover:-translate-y-0.5">
-                    Замовити
-                </a>
-
-                <!-- Mobile Menu Toggle -->
-                <div class="md:hidden flex items-center">
-                    <button class="text-premiumNavy focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
-                        <i class="fa-solid fa-bars text-2xl"></i>
-                    </button>
-                </div>
+    <!-- Навігація -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-green-700">Новотаромське</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="hover:text-green-600">Головна</a>
+                <a href="#" class="hover:text-green-600">Про село</a>
+                <a href="#" class="hover:text-green-600">Адміністрація</a>
+                <a href="#" class="hover:text-green-600">Мешканцям</a>
+                <a href="#" class="hover:text-green-600">Бізнес</a>
             </div>
+            <button class="bg-green-700 text-white px-5 py-2 rounded-lg hover:bg-green-800 transition">Контакти</button>
         </div>
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-lightBg border-t border-gray-100 absolute w-full shadow-premium">
-            <a href="#about" class="block px-6 py-4 text-sm uppercase tracking-widest text-gray-600 hover:text-premiumGold">Про мед</a>
-            <a href="#product" class="block px-6 py-4 text-sm uppercase tracking-widest text-gray-600 hover:text-premiumGold">Колекція</a>
-            <a href="#advantages" class="block px-6 py-4 text-sm uppercase tracking-widest text-gray-600 hover:text-premiumGold">Якість</a>
+    </nav>
+
+    <!-- Hero Блок -->
+    <header class="hero-bg h-[500px] flex items-center justify-center text-center text-white">
+        <div class="px-4">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Ласкаво просимо до Новотаромського!</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Громада, що розвивається: прозорість, комфорт та можливості для кожного.</p>
+            <div class="flex flex-wrap gap-4 justify-center">
+                <button class="bg-white text-green-700 px-8 py-3 rounded-full font-bold shadow-lg">Важливі повідомлення</button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-green-700 transition">ЦНАП онлайн</button>
+            </div>
         </div>
     </header>
 
-    <section class="pt-24 lg:min-h-screen flex items-center relative overflow-hidden">
-        <div class="max-w-7xl mx-auto w-full px-6 lg:px-12 relative z-10 py-12 lg:py-0">
-            <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
-                <!-- Text Content -->
-                <div class="w-full lg:w-1/2 text-center lg:text-left pt-10 lg:pt-0">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-6">
-                        <div class="h-[1px] w-12 bg-premiumGold"></div>
-                        <span class="text-premiumGold text-xs font-semibold tracking-[0.2em] uppercase">Природне золото</span>
-                    </div>
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-light text-premiumNavy leading-tight mb-8">
-                        Елітний буркуновий мед з <br><span class="font-medium">українських ланів</span>
-                    </h1>
-                    <p class="text-gray-500 text-lg font-light leading-relaxed mb-10 max-w-lg mx-auto lg:mx-0">
-                        Витончений смак, світлий бурштиновий відтінок та тонкий ванільний аромат. Зібрано вручну на екологічно чистих пасіках для вашого здоров'я.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start items-center">
-                        <a href="#product" class="px-10 py-4 bg-premiumNavy text-white text-sm uppercase tracking-widest rounded-full hover:bg-darkAccent transition-all duration-500 shadow-premium">
-                            Придбати мед
-                        </a>
-                        <a href="#about" class="group flex items-center gap-3 text-premiumNavy text-sm uppercase tracking-widest font-medium hover:text-premiumGold transition-colors">
-                            <span>Дізнатись більше</span>
-                            <i class="fa-solid fa-arrow-right-long transform group-hover:translate-x-2 transition-transform"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Hero Image -->
-                <div class="w-full lg:w-1/2 relative">
-                    <div class="absolute inset-0 bg-premiumGold/10 rounded-full blur-3xl transform translate-x-10 translate-y-10"></div>
-                    <div class="relative aspect-[4/5] w-full max-w-md mx-auto rounded-[2rem] overflow-hidden shadow-2xl">
-                        <img src="https://images.unsplash.com/photo-1550596334-7bb40a71b6bc?auto=format&fit=crop&q=80&w=800" 
-                             alt="Елітний мед" 
-                             class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-1000"
-                             onerror="this.src='https://placehold.co/800x1000/0B2447/D4AF37?text=Мед'">
-                        <div class="absolute inset-0 border border-white/20 rounded-[2rem] z-10 pointer-events-none"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="py-24 lg:py-32 bg-white relative">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12">
-            <div class="text-center max-w-2xl mx-auto mb-20">
-                <span class="text-premiumGold text-xs font-semibold tracking-[0.2em] uppercase block mb-4">Справжня рідкість</span>
-                <h2 class="text-3xl md:text-4xl font-light text-premiumNavy">Що робить буркуновий мед особливим?</h2>
-            </div>
-            
-            <div class="grid lg:grid-cols-3 gap-12 lg:gap-8">
-                <!-- Card 1 -->
-                <div class="group bg-lightBg p-10 rounded-2xl border border-gray-100 hover:shadow-premium transition-all duration-500">
-                    <div class="w-12 h-12 border border-premiumGold rounded-full flex items-center justify-center text-premiumGold mb-8 group-hover:bg-premiumGold group-hover:text-white transition-colors duration-300">
-                        <i class="fa-solid fa-droplet text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-medium text-premiumNavy mb-4">Еталонний колір</h3>
-                    <p class="text-gray-500 font-light leading-relaxed">Він вирізняється надзвичайно світлим, майже білим або ніжно-бурштиновий кольором, що свідчить про його чистоту та високий клас.</p>
-                </div>
-                <!-- Card 2 -->
-                <div class="group bg-lightBg p-10 rounded-2xl border border-gray-100 hover:shadow-premium transition-all duration-500">
-                    <div class="w-12 h-12 border border-premiumGold rounded-full flex items-center justify-center text-premiumGold mb-8 group-hover:bg-premiumGold group-hover:text-white transition-colors duration-300">
-                        <i class="fa-solid fa-leaf text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-medium text-premiumNavy mb-4">Тонкий аромат</h3>
-                    <p class="text-gray-500 font-light leading-relaxed">Смак позбавлений різкості. Мед тане у роті, залишаючи після себе легкий, ледь вловимий ванільний післясмак.</p>
-                </div>
-                <!-- Card 3 -->
-                <div class="group bg-lightBg p-10 rounded-2xl border border-gray-100 hover:shadow-premium transition-all duration-500">
-                    <div class="w-12 h-12 border border-premiumGold rounded-full flex items-center justify-center text-premiumGold mb-8 group-hover:bg-premiumGold group-hover:text-white transition-colors duration-300">
-                        <i class="fa-solid fa-spa text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-medium text-premiumNavy mb-4">Цілюща сила</h3>
-                    <p class="text-gray-500 font-light leading-relaxed">Відомий своїми заспокійливими властивостями, покращує сон та ідеально підходить для відновлення сил організму.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="product" class="py-24 lg:py-32 bg-lightBg border-y border-gray-200/50">
-        <div class="max-w-6xl mx-auto px-6 lg:px-12">
-            <div class="bg-white rounded-[2rem] shadow-premium overflow-hidden flex flex-col md:flex-row">
-                
-                <div class="md:w-1/2 relative aspect-square md:aspect-auto">
-                    <img src="https://images.unsplash.com/photo-1587049352851-8d4e89134cc1?auto=format&fit=crop&q=80&w=800" 
-                         alt="Банка преміального меду" 
-                         class="absolute inset-0 w-full h-full object-cover"
-                         onerror="this.src='https://placehold.co/800x800/FDFBF7/D4AF37?text=Продукт'">
-                </div>
-
-                <div class="md:w-1/2 p-10 lg:p-16 flex flex-col justify-center">
-                    <span class="text-premiumGold text-xs font-semibold tracking-[0.2em] uppercase mb-4">Класична колекція</span>
-                    <h3 class="text-3xl font-light text-premiumNavy mb-2">Буркуновий Мед</h3>
-                    <p class="text-gray-400 text-sm mb-8">Об'єм: 1 літр (Скло)</p>
-                    
-                    <p class="text-gray-600 font-light leading-relaxed mb-8">
-                        Бездоганний вибір для справжніх поціновувачів. Зібраний далеко від цивілізації, цей мед зберігає первозданну енергію природи.
-                    </p>
-
-                    <div class="flex items-end gap-6 mb-10">
-                        <div>
-                            <div class="text-4xl font-medium text-premiumNavy">300 <span class="text-xl text-gray-400 font-light">грн</span></div>
-                        </div>
-                    </div>
-                    
-                    <button onclick="openModal()" class="w-full py-4 bg-premiumNavy hover:bg-darkAccent text-white text-sm tracking-widest uppercase rounded-full shadow-lg transition-all duration-300">
-                        Оформити замовлення
-                    </button>
-                    
-                    <div class="mt-6 flex items-center justify-center gap-4 text-xs text-gray-400 uppercase tracking-wider">
-                        <span class="flex items-center gap-2"><i class="fa-solid fa-check text-premiumGold"></i> 100% Натурально</span>
-                        <span class="flex items-center gap-2"><i class="fa-solid fa-check text-premiumGold"></i> Збір 2026</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="advantages" class="py-24 lg:py-32 bg-premiumNavy text-white relative">
-        <!-- Тонкий декоративний елемент -->
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1px] h-24 bg-gradient-to-b from-premiumGold to-transparent"></div>
-        
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 pt-10">
-            <div class="text-center max-w-2xl mx-auto mb-20">
-                <span class="text-premiumGold text-xs font-semibold tracking-[0.2em] uppercase block mb-4">Наші принципи</span>
-                <h2 class="text-3xl md:text-4xl font-light text-white">Безкомпромісна якість</h2>
-            </div>
-            
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12">
-                <div class="text-center group">
-                    <i class="fa-solid fa-crown text-3xl text-premiumGold mb-6 opacity-80 group-hover:opacity-100 transition-opacity group-hover:scale-110 transform duration-500"></i>
-                    <h4 class="text-lg font-medium tracking-wide mb-3">Власна справа</h4>
-                    <p class="text-gray-400 font-light text-sm">Сімейна пасіка з жорстким контролем кожного етапу створення продукту.</p>
-                </div>
-                <div class="text-center group">
-                    <i class="fa-solid fa-microscope text-3xl text-premiumGold mb-6 opacity-80 group-hover:opacity-100 transition-opacity group-hover:scale-110 transform duration-500"></i>
-                    <h4 class="text-lg font-medium tracking-wide mb-3">Сертифікація</h4>
-                    <p class="text-gray-400 font-light text-sm">Кожна партія проходить ретельний лабораторний аналіз на чистоту.</p>
-                </div>
-                <div class="text-center group">
-                    <i class="fa-solid fa-box-open text-3xl text-premiumGold mb-6 opacity-80 group-hover:opacity-100 transition-opacity group-hover:scale-110 transform duration-500"></i>
-                    <h4 class="text-lg font-medium tracking-wide mb-3">Естетика</h4>
-                    <p class="text-gray-400 font-light text-sm">Преміальне пакування, що ідеально підійде для подарунка близьким.</p>
-                </div>
-                <div class="text-center group">
-                    <i class="fa-solid fa-shield-heart text-3xl text-premiumGold mb-6 opacity-80 group-hover:opacity-100 transition-opacity group-hover:scale-110 transform duration-500"></i>
-                    <h4 class="text-lg font-medium tracking-wide mb-3">Підтримка ЗСУ</h4>
-                    <p class="text-gray-400 font-light text-sm">Частина прибутку системно спрямовується на допомогу захисникам України.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="reviews" class="py-24 bg-white border-b border-gray-100">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-light text-premiumNavy">Слова наших клієнтів</h2>
-            </div>
-            
+    <!-- Основний контент -->
+    <main class="container mx-auto px-6 py-16">
+        <!-- Секція новин -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 border-l-4 border-green-700 pl-4">Останні новини</h2>
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- Review -->
-                <div class="p-8 bg-lightBg rounded-2xl border border-gray-100">
-                    <div class="flex text-premiumGold mb-6 text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-600 font-light leading-relaxed mb-8">"Неймовірна якість. Мед настільки ніжний, що просто тане. Дуже сподобалось пакування — виглядає дорого і стильно."</p>
-                    <div class="flex items-center gap-4">
-                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100&h=100" alt="Avatar" class="w-12 h-12 rounded-full object-cover grayscale">
-                        <div>
-                            <h5 class="text-sm font-medium text-premiumNavy">Олена М.</h5>
-                            <p class="text-xs text-gray-400">Київ</p>
-                        </div>
-                    </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <span class="text-sm text-green-600 font-bold">07.06.2026</span>
+                    <h3 class="text-xl font-bold mt-2 mb-3">Оновлення інфраструктури в центрі села</h3>
+                    <p class="text-gray-600">Розпочато роботи з благоустрою центральної площі...</p>
                 </div>
-                <!-- Review -->
-                <div class="p-8 bg-lightBg rounded-2xl border border-gray-100">
-                    <div class="flex text-premiumGold mb-6 text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-600 font-light leading-relaxed mb-8">"Брав на подарунок батькам. Вони в захваті від аромату. Дійсно відчувається, що це справжній крафтовий продукт."</p>
-                    <div class="flex items-center gap-4">
-                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100&h=100" alt="Avatar" class="w-12 h-12 rounded-full object-cover grayscale">
-                        <div>
-                            <h5 class="text-sm font-medium text-premiumNavy">Ігор В.</h5>
-                            <p class="text-xs text-gray-400">Львів</p>
-                        </div>
-                    </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <span class="text-sm text-green-600 font-bold">05.06.2026</span>
+                    <h3 class="text-xl font-bold mt-2 mb-3">Звіт про виконання бюджету за квартал</h3>
+                    <p class="text-gray-600">Публікуємо офіційні дані про використання коштів...</p>
                 </div>
-                <!-- Review -->
-                <div class="p-8 bg-lightBg rounded-2xl border border-gray-100">
-                    <div class="flex text-premiumGold mb-6 text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-600 font-light leading-relaxed mb-8">"Замовляю тільки тут. Буркуновий мед найкращий. Окремо хочу відзначити бездоганний сервіс та швидку доставку."</p>
-                    <div class="flex items-center gap-4">
-                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100&h=100" alt="Avatar" class="w-12 h-12 rounded-full object-cover grayscale">
-                        <div>
-                            <h5 class="text-sm font-medium text-premiumNavy">Марія С.</h5>
-                            <p class="text-xs text-gray-400">Одеса</p>
-                        </div>
-                    </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <span class="text-sm text-green-600 font-bold">01.06.2026</span>
+                    <h3 class="text-xl font-bold mt-2 mb-3">День захисту дітей: свято для малечі</h3>
+                    <p class="text-gray-600">Активно провели час разом з нашими юними мешканцями...</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Aesthetic Image Grid -->
-    <section class="flex flex-wrap md:flex-nowrap w-full">
-        <div class="w-1/2 md:w-1/4 aspect-square overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1582662057753-3118abfb9633?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105" alt="Gallery">
-        </div>
-        <div class="w-1/2 md:w-1/4 aspect-square overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1621252178970-82d2b512c1eb?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105" alt="Gallery">
-        </div>
-        <div class="w-1/2 md:w-1/4 aspect-square overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105" alt="Gallery">
-        </div>
-        <div class="w-1/2 md:w-1/4 aspect-square overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1574888126742-0f56bc229986?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105" alt="Gallery">
-        </div>
-    </section>
+        <!-- Картки напрямків -->
+        <section class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-green-50 p-8 rounded-2xl border border-green-100 text-center">
+                <h4 class="font-bold text-lg mb-2">Адміністрація</h4>
+                <p class="text-sm text-gray-600">Структура, документи та звіти</p>
+            </div>
+            <div class="bg-blue-50 p-8 rounded-2xl border border-blue-100 text-center">
+                <h4 class="font-bold text-lg mb-2">ЦНАП</h4>
+                <p class="text-sm text-gray-600">Адміністративні послуги онлайн</p>
+            </div>
+            <div class="bg-yellow-50 p-8 rounded-2xl border border-yellow-100 text-center">
+                <h4 class="font-bold text-lg mb-2">Інвестиції</h4>
+                <p class="text-sm text-gray-600">Земельні ділянки та партнерство</p>
+            </div>
+            <div class="bg-purple-50 p-8 rounded-2xl border border-purple-100 text-center">
+                <h4 class="font-bold text-lg mb-2">Транспорт</h4>
+                <p class="text-sm text-gray-600">Розклад громадського транспорту</p>
+            </div>
+        </section>
+    </main>
 
-    <footer class="bg-[#051124] text-gray-400 pt-20 pb-10">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12">
-            <div class="grid md:grid-cols-12 gap-12 mb-16">
-                <!-- Brand -->
-                <div class="md:col-span-5">
-                    <div class="flex items-center gap-3 mb-6">
-                        <i class="fa-solid fa-droplet text-premiumGold text-2xl"></i>
-                        <span class="font-medium text-xl text-white tracking-widest uppercase">Медовий<span class="text-premiumGold">Край</span></span>
-                    </div>
-                    <p class="font-light leading-relaxed max-w-sm text-sm">
-                        Створюємо продукт еталонної якості з повагою до природи та любов'ю до своєї справи.
-                    </p>
-                </div>
-                
-                <!-- Links -->
-                <div class="md:col-span-3">
-                    <h4 class="text-white text-sm uppercase tracking-widest font-medium mb-6">Навігація</h4>
-                    <ul class="space-y-4 font-light text-sm">
-                        <li><a href="#about" class="hover:text-premiumGold transition-colors">Про мед</a></li>
-                        <li><a href="#product" class="hover:text-premiumGold transition-colors">Замовити</a></li>
-                        <li><a href="#advantages" class="hover:text-premiumGold transition-colors">Переваги</a></li>
-                    </ul>
-                </div>
-                
-                <!-- Contacts -->
-                <div class="md:col-span-4">
-                    <h4 class="text-white text-sm uppercase tracking-widest font-medium mb-6">Зв'язок</h4>
-                    <ul class="space-y-4 font-light text-sm">
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-phone text-premiumGold"></i>
-                            <a href="tel:+380000000000" class="hover:text-white transition-colors">+38 (099) 123 45 67</a>
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-envelope text-premiumGold"></i>
-                            <a href="mailto:info@medkray.ua" class="hover:text-white transition-colors">info@medkray.ua</a>
-                        </li>
-                        <li class="flex gap-4 mt-6">
-                            <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:border-premiumGold hover:text-premiumGold transition-all">
-                                <i class="fa-brands fa-instagram"></i>
-                            </a>
-                            <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:border-premiumGold hover:text-premiumGold transition-all">
-                                <i class="fa-brands fa-telegram"></i>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-light tracking-wide">
-                <p>&copy; 2026 Медовий Край. Всі права захищено.</p>
-                <p class="mt-2 md:mt-0">Створено в Україні</p>
-            </div>
+    <!-- Футер -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2026 Новотаромська сільська рада. Всі права захищено.</p>
+            <p class="text-gray-400 mt-2 text-sm">Цифрова платформа громади</p>
         </div>
     </footer>
 
-    <!-- Order Modal -->
-    <div id="orderModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
-        <div class="absolute inset-0 bg-[#0B2447]/80 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
-        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md relative z-10 overflow-hidden">
-            
-            <!-- Close btn -->
-            <button onclick="closeModal()" class="absolute top-6 right-6 text-gray-400 hover:text-gray-800 transition-colors z-20">
-                <i class="fa-solid fa-xmark text-xl"></i>
-            </button>
-
-            <!-- Modal Content -->
-            <div id="formContent" class="p-10">
-                <div class="text-center mb-8">
-                    <span class="text-premiumGold text-xs font-semibold tracking-[0.2em] uppercase block mb-2">Замовлення</span>
-                    <h3 class="text-2xl font-light text-premiumNavy">Буркуновий Мед</h3>
-                </div>
-                
-                <form id="orderForm" class="space-y-6" onsubmit="submitOrder(event)">
-                    <div class="flex justify-between items-center border-b border-gray-200 pb-4">
-                        <label class="text-sm font-medium text-gray-600 uppercase tracking-wide">Кількість</label>
-                        <div class="flex items-center gap-4">
-                            <button type="button" onclick="updateQty(-1)" class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center hover:border-premiumNavy text-gray-500 transition-colors">-</button>
-                            <input type="number" id="qty" value="1" min="1" class="w-8 text-center text-lg font-medium text-premiumNavy bg-transparent outline-none" readonly>
-                            <button type="button" onclick="updateQty(1)" class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center hover:border-premiumNavy text-gray-500 transition-colors">+</button>
-                        </div>
-                    </div>
-                    
-                    <div>
-                        <input type="text" required class="w-full px-0 py-3 border-b border-gray-300 bg-transparent text-premiumNavy placeholder-gray-400 focus:border-premiumGold outline-none transition-colors text-sm" placeholder="Ваше ім'я">
-                    </div>
-                    <div>
-                        <input type="tel" required class="w-full px-0 py-3 border-b border-gray-300 bg-transparent text-premiumNavy placeholder-gray-400 focus:border-premiumGold outline-none transition-colors text-sm" placeholder="Номер телефону">
-                    </div>
-                    
-                    <div class="pt-6 flex justify-between items-center">
-                        <span class="text-sm text-gray-500 uppercase tracking-widest">Разом:</span>
-                        <span id="totalPrice" class="text-2xl font-medium text-premiumNavy">300 грн</span>
-                    </div>
-                    
-                    <button type="submit" class="w-full py-4 bg-premiumNavy hover:bg-darkAccent text-white text-sm tracking-widest uppercase rounded-full shadow-lg transition-all duration-300 mt-4">
-                        Підтвердити
-                    </button>
-                </form>
-            </div>
-            
-            <!-- Success Message -->
-            <div id="successMessage" class="hidden p-12 text-center">
-                <div class="w-16 h-16 border border-premiumGold text-premiumGold rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
-                    <i class="fa-solid fa-check"></i>
-                </div>
-                <h3 class="text-2xl font-light text-premiumNavy mb-4">Замовлення прийнято</h3>
-                <p class="text-gray-500 font-light text-sm mb-8">Ми зв'яжемося з вами найближчим часом для підтвердження деталей.</p>
-                <button onclick="closeModal()" class="px-8 py-3 bg-gray-100 text-premiumNavy text-xs uppercase tracking-widest rounded-full hover:bg-gray-200 transition-colors">
-                    Повернутись на сайт
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        // Modal Logic
-        const modal = document.getElementById('orderModal');
-        const formContent = document.getElementById('formContent');
-        const form = document.getElementById('orderForm');
-        const successMsg = document.getElementById('successMessage');
-        const qtyInput = document.getElementById('qty');
-        const totalPriceEl = document.getElementById('totalPrice');
-        const PRICE_PER_JAR = 300;
-
-        function openModal() {
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            // Reset state
-            formContent.classList.remove('hidden');
-            successMsg.classList.add('hidden');
-            form.reset();
-            qtyInput.value = 1;
-            updateTotal();
-            document.body.style.overflow = 'hidden'; 
-        }
-
-        function closeModal() {
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.body.style.overflow = '';
-        }
-
-        function updateQty(change) {
-            let current = parseInt(qtyInput.value) || 1;
-            let newVal = current + change;
-            if (newVal >= 1) {
-                qtyInput.value = newVal;
-                updateTotal();
-            }
-        }
-
-        function updateTotal() {
-            let qty = parseInt(qtyInput.value) || 1;
-            totalPriceEl.textContent = `${qty * PRICE_PER_JAR} грн`;
-        }
-
-        function submitOrder(e) {
-            e.preventDefault();
-            formContent.classList.add('hidden');
-            successMsg.classList.remove('hidden');
-        }
-
-        // Mobile Menu closure
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                document.getElementById('mobile-menu').classList.add('hidden');
-            });
-        });
-    </script>
 </body>
 </html>
